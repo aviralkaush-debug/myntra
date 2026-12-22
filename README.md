@@ -18,11 +18,27 @@ FitTogether is a full-stack fashion storefront built with Next.js 16 and Postgre
 - **Personalised Outfit Generation**: Combines body proportions with audience, preferred fit, occasion, max budget, and colour preferences to generate 3 complete outfits from the live PostgreSQL catalogue.
 - **Virtual Try-On Preview**: Previews selected garments on a built-in demo model using Hugging Face ZeroGPU (`HF_TOKEN`).
 
-### 3. Core Storefront Modules
-- **Interactive Catalog & Filters (`/catalog`, `/products/[slug]`)**: Server-side PostgreSQL filtering by audience, category, occasion, integer-paise price range, in-stock size, and search query, with URL-synced state, size charts, and explicit size selection.
-- **Lock & Remix Outfit Builder & Sharing (`/builder`, `/lookbook`, `/looks/[shareToken]`)**: 3-slot (`TOP`, `BOTTOM`, `THIRD`) deterministic outfit engine with budget diagnostics, PostgreSQL persistence, idempotent bookmarking, and revocable public share links.
-- **Rule-Based Size & Fit Advisor**: Garment-measurement matching (capped at 85% confidence) and height/weight reference matching (capped at 55% confidence), with explicit UK shoe sizing and out-of-stock handling.
-- **Cart, Mock Checkout, Fit Feedback & Store Insights (`/cart`, `/checkout`, `/orders`, `/insights`)**: Atomic 3-piece cart additions, transactional checkout with idempotency keys and stock decrements, post-delivery fit feedback, and an admin-only insights dashboard.
+### Features
+
+#### Fashion Catalog & Smart Filters
+- Filters for Category, Occasion (Casual / Ethnic / Party / Office), Budget Range and Size Availability
+- Search
+
+#### Mix-and-Match Outfit Builder
+- Top + Bottom + Footwear/Accessory
+- Combined price
+- Save outfits to profile
+- Shareable outfit link
+
+#### Smart Size & Fit Confidence Advisor
+- Height, weight and preferred fit (Slim / Regular / Relaxed)
+- Recommended size (S / M / L / XL)
+- Fit Confidence % before adding to cart
+
+#### Cart, Mock Checkout & Fit-Feedback Loop
+- Cart and order placement
+- Post-order Fit Feedback / Return Reason form
+- Store Insights: most-saved outfits and top sizing issues
 
 ---
 
