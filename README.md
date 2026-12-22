@@ -21,12 +21,12 @@ A Myntra-inspired 24-hour hackathon storefront that solves two connected shoppin
 
 | Page | Preview |
 |------|---------|
-| Catalog & Filters | ![Catalog](docs/screenshots/catalog.png) |
-| Outfit Builder | ![Builder](docs/screenshots/builder.png) |
-| Size & Fit Advisor | ![Fit Advisor](docs/screenshots/fit-advisor.png) |
-| Cart & Checkout | ![Cart & Checkout](docs/screenshots/cart-checkout.png) |
-| Store Insights | ![Insights](docs/screenshots/insights.png) |
-| Shared Look | ![Shared Look](docs/screenshots/shared-look.png) |
+| Catalog & Filters | ![Catalog](docs/screenshots/catalog-live.png) |
+| Outfit Builder | ![Builder](docs/screenshots/builder-live.png) |
+| Size & Fit Advisor | ![Fit Advisor](docs/screenshots/fit-advisor-live.png) |
+| Cart & Checkout | ![Cart & Checkout](docs/screenshots/cart-checkout-live.png) |
+| Store Insights | ![Insights](docs/screenshots/insights-live.png) |
+| Shared Look | ![Shared Look](docs/screenshots/shared-look-live.png) |
 | Squad Room & Group Stylist | ![Squad Room and Group Stylist](docs/screenshots/squad-room-stylist.png) |
 
 ---
