@@ -21,24 +21,24 @@ FitTogether is a full-stack fashion storefront built with Next.js 16 and Postgre
 ### Features
 
 #### Fashion Catalog & Smart Filters
-- Filters for Category, Occasion (Casual / Ethnic / Party / Office), Budget Range and Size Availability
-- Search
+Browse the catalogue with server-side filtering and live search across all shoppable sections.
+- **Filters**: Category, Occasion (Casual / Ethnic / Party / Office), Budget Range, and in-stock Size Availability
+- **Search**: Fast keyword search with URL-synced filter state
 
 #### Mix-and-Match Outfit Builder
-- Top + Bottom + Footwear/Accessory
-- Combined price
-- Save outfits to profile
-- Shareable outfit link
+Assemble complete 3-piece looks within budget using deterministic Lock & Remix combinations.
+- **3-Slot Styling**: Pair Top + Bottom + Footwear/Accessory with live combined pricing
+- **Save & Share**: Save outfits to your profile lookbook and generate revocable shareable links
 
 #### Smart Size & Fit Confidence Advisor
-- Height, weight and preferred fit (Slim / Regular / Relaxed)
-- Recommended size (S / M / L / XL)
-- Fit Confidence % before adding to cart
+Get transparent, rule-based size recommendations backed by garment measurements rather than guesswork.
+- **Fit Profile**: Uses height, weight, and preferred fit (Slim / Regular / Relaxed)
+- **Size & Confidence**: Recommends your size (S / M / L / XL or UK shoe size) with a Fit Confidence % before adding to cart
 
 #### Cart, Mock Checkout & Fit-Feedback Loop
-- Cart and order placement
-- Post-order Fit Feedback / Return Reason form
-- Store Insights: most-saved outfits and top sizing issues
+Complete end-to-end shopping with simulated delivery and sizing analytics.
+- **Cart & Checkout**: Atomic cart additions, mock order placement, and stock updates
+- **Post-Order Loop**: Submit Fit Feedback / Return Reasons to feed Store Insights (most-saved outfits and top sizing issues)
 
 ---
 
