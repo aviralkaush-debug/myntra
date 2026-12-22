@@ -3,6 +3,7 @@
 FitTogether is a full-stack fashion storefront built with Next.js 16 and PostgreSQL that solves three connected shopping problems: coordinating group outfits for events, previewing personalised looks with computer vision, and choosing the right garment size with transparent, rule-based confidence.
 
 ---
+website link: https://myntra-irwvzfq96-shalomdk.vercel.app/
 
 ## Main Features
 
